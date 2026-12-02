@@ -23,9 +23,9 @@ The following dataset notes the pilot periods run in various states.
 \item{pilot}{month and year of pilot}
 }
 
-Other pilot: 
-\code{\link{return_latest_pilot}()},
-\code{\link{set_pilot}()}
+Other pilot:
+\code{\link[=return_latest_pilot]{return_latest_pilot()}},
+\code{\link[=set_pilot]{set_pilot()}}
 }
 \concept{pilot}
 \keyword{datasets}

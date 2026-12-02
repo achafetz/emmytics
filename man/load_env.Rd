@@ -28,7 +28,7 @@ folder. This function will use dotenv to load the variables from the
 call.
 }
 \seealso{
-Other env: 
-\code{\link{setup_env_file}()}
+Other env:
+\code{\link[=setup_env_file]{setup_env_file()}}
 }
 \concept{env}

@@ -21,13 +21,13 @@ df <- parse_mixpanel_data(raw_text)
 }
 }
 \seealso{
-Other api: 
-\code{\link{cache_mixpanel}()},
-\code{\link{deduplicate_mixpanel}()},
-\code{\link{fetch_mixpanel}()},
-\code{\link{get_mixpanel_data}()},
-\code{\link{load_cached_mixpanel}()},
-\code{\link{standardize_properties}()}
+Other api:
+\code{\link[=cache_mixpanel]{cache_mixpanel()}},
+\code{\link[=deduplicate_mixpanel]{deduplicate_mixpanel()}},
+\code{\link[=fetch_mixpanel]{fetch_mixpanel()}},
+\code{\link[=get_mixpanel_data]{get_mixpanel_data()}},
+\code{\link[=load_cached_mixpanel]{load_cached_mixpanel()}},
+\code{\link[=standardize_properties]{standardize_properties()}}
 }
 \concept{api}
 \keyword{internal}

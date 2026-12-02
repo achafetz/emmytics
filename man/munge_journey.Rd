@@ -33,8 +33,8 @@ df_mp \%>\%
 \code{\link{plot_journey}} for visualizing this data or
 \code{\link{follow_applicant}} for a tabular view of all events
 
-Other app_journey: 
-\code{\link{follow_applicant}()},
-\code{\link{plot_journey}()}
+Other app_journey:
+\code{\link[=follow_applicant]{follow_applicant()}},
+\code{\link[=plot_journey]{plot_journey()}}
 }
 \concept{app_journey}

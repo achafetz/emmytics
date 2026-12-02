@@ -12,7 +12,6 @@ License: MIT + file LICENSE
 URL: https://aaron-chafetz.com/emmytics 
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
 Imports: 
     arrow,
     base,
@@ -39,3 +38,4 @@ Suggests:
     knitr,
     rmarkdown
 VignetteBuilder: knitr
+Config/roxygen2/version: 8.0.0

@@ -32,8 +32,8 @@ df_mp \%>\%
 \code{\link{munge_journey}} for how data are munged for
 \code{\link{plot_journey}} which visualizing this data
 
-Other app_journey: 
-\code{\link{munge_journey}()},
-\code{\link{plot_journey}()}
+Other app_journey:
+\code{\link[=munge_journey]{munge_journey()}},
+\code{\link[=plot_journey]{plot_journey()}}
 }
 \concept{app_journey}

@@ -13,13 +13,13 @@ standardize_properties(prop)
 Helper function to standardize any field that might be inconsistent
 }
 \seealso{
-Other api: 
-\code{\link{cache_mixpanel}()},
-\code{\link{deduplicate_mixpanel}()},
-\code{\link{fetch_mixpanel}()},
-\code{\link{get_mixpanel_data}()},
-\code{\link{load_cached_mixpanel}()},
-\code{\link{parse_mixpanel}()}
+Other api:
+\code{\link[=cache_mixpanel]{cache_mixpanel()}},
+\code{\link[=deduplicate_mixpanel]{deduplicate_mixpanel()}},
+\code{\link[=fetch_mixpanel]{fetch_mixpanel()}},
+\code{\link[=get_mixpanel_data]{get_mixpanel_data()}},
+\code{\link[=load_cached_mixpanel]{load_cached_mixpanel()}},
+\code{\link[=parse_mixpanel]{parse_mixpanel()}}
 }
 \concept{api}
 \keyword{internal}

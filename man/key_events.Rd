@@ -42,7 +42,7 @@ key_events
 \seealso{
 \code{\link{key_events_clean}}, \code{\link{key_events_clean_br}}
 
-Other key_events: 
+Other key_events:
 \code{\link{key_events_clean}},
 \code{\link{key_events_clean_br}}
 }

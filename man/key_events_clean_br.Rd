@@ -25,7 +25,7 @@ limited horizontal space where vertical text wrapping is preferred.
 \code{\link{key_events}} for the original event names,
 \code{\link{key_events_clean}} for the space-separated version
 
-Other key_events: 
+Other key_events:
 \code{\link{key_events}},
 \code{\link{key_events_clean}}
 }

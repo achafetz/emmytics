@@ -21,13 +21,13 @@ clean_df <- deduplicate_mixpanel_events(df)
 }
 }
 \seealso{
-Other api: 
-\code{\link{cache_mixpanel}()},
-\code{\link{fetch_mixpanel}()},
-\code{\link{get_mixpanel_data}()},
-\code{\link{load_cached_mixpanel}()},
-\code{\link{parse_mixpanel}()},
-\code{\link{standardize_properties}()}
+Other api:
+\code{\link[=cache_mixpanel]{cache_mixpanel()}},
+\code{\link[=fetch_mixpanel]{fetch_mixpanel()}},
+\code{\link[=get_mixpanel_data]{get_mixpanel_data()}},
+\code{\link[=load_cached_mixpanel]{load_cached_mixpanel()}},
+\code{\link[=parse_mixpanel]{parse_mixpanel()}},
+\code{\link[=standardize_properties]{standardize_properties()}}
 }
 \concept{api}
 \keyword{internal}

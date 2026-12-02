@@ -35,8 +35,8 @@ latest <- return_latest_pilot(df_mp)
 \seealso{
 \code{\link{pilot_pds}}, \code{\link{set_pilot}}
 
-Other pilot: 
+Other pilot:
 \code{\link{pilot_pds}},
-\code{\link{set_pilot}()}
+\code{\link[=set_pilot]{set_pilot()}}
 }
 \concept{pilot}

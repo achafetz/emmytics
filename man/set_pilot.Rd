@@ -18,8 +18,8 @@ Standardizes the naming of the pilots and period for analysis.
 \seealso{
 \code{\link{pilot_pds}}, \code{\link{return_latest_pilot}}
 
-Other pilot: 
+Other pilot:
 \code{\link{pilot_pds}},
-\code{\link{return_latest_pilot}()}
+\code{\link[=return_latest_pilot]{return_latest_pilot()}}
 }
 \concept{pilot}

@@ -1,5 +1,6 @@
 # emmytics 1.0
 
+* Updated error handling for requests [2026-12-02]
 * Change default caching of file to local directory [2026-05-07]
 
 # emmytics 0.0.0.9000

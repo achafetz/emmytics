@@ -25,7 +25,7 @@ when creating visualizations or reports where readability is important.
 \code{\link{key_events}} for the original event names,
 \code{\link{key_events_clean_br}} for the line break version
 
-Other key_events: 
+Other key_events:
 \code{\link{key_events}},
 \code{\link{key_events_clean_br}}
 }

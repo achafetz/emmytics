@@ -20,5 +20,10 @@ Useful links:
 \author{
 \strong{Maintainer}: Aaron Chafetz \email{aaron.chafetz@cms.hhs.gov} (\href{https://orcid.org/0009-0009-6460-5571}{ORCID})
 
+Authors:
+\itemize{
+  \item Aaron Chafetz \email{aaron.chafetz@cms.hhs.gov} (\href{https://orcid.org/0009-0009-6460-5571}{ORCID})
+}
+
 }
 \keyword{internal}
