@@ -15,3 +15,8 @@ Useful links:
 
 **Maintainer**: Aaron Chafetz <aaron.chafetz@cms.hhs.gov>
 ([ORCID](https://orcid.org/0009-0009-6460-5571))
+
+Authors:
+
+- Aaron Chafetz <aaron.chafetz@cms.hhs.gov>
+  ([ORCID](https://orcid.org/0009-0009-6460-5571))
