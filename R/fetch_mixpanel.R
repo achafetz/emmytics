@@ -31,7 +31,13 @@ fetch_mixpanel <- function(params, env_path){
   #api endpoint url
   mixpanel_url = "https://data.mixpanel.com/api/2.0/export"
   
-  cli::cli_progress_step("Fetching data from Mixpanel API...", spinner = TRUE)
+  progress_id <- cli::cli_progress_step(
+    "Fetching data from Mixpanel API...",
+    msg_done = "Fetched data from Mixpanel API.",
+    msg_failed = "Mixpanel API request failed.",
+    spinner = TRUE,
+    .auto_close = FALSE
+  )
   
   #make API request
   response <- tryCatch({
@@ -42,6 +48,7 @@ fetch_mixpanel <- function(params, env_path){
       query = params
     )
   }, error = function(e) {
+    cli::cli_progress_done(id = progress_id, result = "failed")
     cli::cli_alert_danger("API request failed: {e$message}")
     return(NULL)
   })
@@ -51,11 +58,12 @@ fetch_mixpanel <- function(params, env_path){
     return(NULL)
   
   if (httr::http_error(response)) {
+    cli::cli_progress_done(id = progress_id, result = "failed")
     cli::cli_alert_danger("API returned status {httr::status_code(response)}")
     return(NULL)
   }
   
-  cli::cli_progress_step("Successfully fetched data from API.")
+  cli::cli_progress_done(id = progress_id, result = "done")
   
   return(httr::content(response, as = "text", encoding = "UTF-8"))
   
